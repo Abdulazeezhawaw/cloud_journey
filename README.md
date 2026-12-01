@@ -1,2 +1,2 @@
-#Cloud Journey
-My Linux, Bash Scripting, and Git practice repository.
+Practicing git brancing on Ubuntu WSL
+
